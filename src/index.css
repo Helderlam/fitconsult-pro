@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+body * {
+visibility: hidden;
+}
+#a4-printable-sheet,
+#a4-printable-sheet * {
+visibility: visible;
+}
+#a4-printable-sheet {
+position: absolute;
+left: 0;
+top: 0;
+width: 100%;
+transform: none !important;
+box-shadow: none !important;
+}
+}
